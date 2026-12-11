@@ -305,7 +305,7 @@ function KolponaAppContent() {
 
   const [isDark, setIsDark] = useState<boolean>(() => {
     try {
-      const saved = localStorage.getItem('zayd_theme');
+      const saved = localStorage.getItem('kathchorki_theme_v2');
       return saved ? saved === 'dark' : true;
     } catch {
       return true;
@@ -320,7 +320,7 @@ function KolponaAppContent() {
       root.classList.remove('dark');
     }
     try {
-      localStorage.setItem('zayd_theme', isDark ? 'dark' : 'light');
+      localStorage.setItem('kathchorki_theme_v2', isDark ? 'dark' : 'light');
     } catch {
       // ignore
     }
